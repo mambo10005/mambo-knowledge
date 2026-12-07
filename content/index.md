@@ -1,6 +1,12 @@
 ---
-title: Welcome to Quartz
+title: 하루 한 뉴스 지식 체계
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+# 하루 한 뉴스 지식 체계
+
+뉴스를 통해 지식을 축적하고 연결합니다.
+
+## 공개 지식
+
+- [[concept-000001|기준금리]]
+- [[entity-000001|한국은행]]
